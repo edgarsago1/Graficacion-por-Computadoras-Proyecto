@@ -76,7 +76,7 @@ Para correr el programa:
 Se imprime en terminal los registros de cada OBJ: Número de vértices, número de caras, y el Bounding Box del modelo (mínimo y máximo en cada eje)
 Se hace una escala para que los modelos puedan verse correctamente.
 
-Se colocan los archivos obj en la carpeta  `/obj/  `, por defecto tenemos 4 arhcivos para hacer las pruebas de carga, pero pueden colocarse los archivos que sean (Importante considerar que puede tomar más tiempo el programa en inciar mientras más archivos tengamos o mayor sea su tamaño)
+Se colocan los archivos obj en la carpeta  `/obj/`, por defecto tenemos 4 arhcivos para hacer las pruebas de carga, pero pueden colocarse los archivos que sean (Importante considerar que puede tomar más tiempo el programa en inciar mientras más archivos tengamos o mayor sea su tamaño)
 
 Después de que los OBJs sean cargados, empézará el despliegue de las figuras. A continuación un ejemplo de cada una de las features del programa.
 
