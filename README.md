@@ -86,7 +86,7 @@ Mediante la tecla Flecha Derecha, puede cambiar el modelo que se está visualiza
 Mediante las teclas 1, 2 y 3 puede cambiarse la manera en la que se dibujan los objetos, siendo nubes de vértices, líneas o caras.
 ![draw](./media/change_draw.gif)
 
-Mediante las teclas A y D puede rotarse el modelo de izquierda a derecha respectivamente.
+Mediante las teclas A y D puede rotarse el modelo de izquierda a derecha.
 ![left/right](./media/rotate_lr.gif)
 
 Mediante las teclas W y S puede rotarse el modelo de arriba a abajo respectivamente.
